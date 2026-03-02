@@ -1,0 +1,29 @@
+2026-02-02 12:19:50 - root - INFO - ============================================================
+2026-02-02 12:19:50 - root - INFO - WKORPUSE Runbook - Logging initialized
+2026-02-02 12:19:50 - root - INFO - Log file: ./logs\20260202_121942\wkorpuse_20260202_121942.log
+2026-02-02 12:19:50 - root - INFO - Log level: DEBUG
+2026-02-02 12:19:50 - root - INFO - Run timestamp: 20260202_121942
+2026-02-02 12:19:50 - root - INFO - Data date: 20260130
+2026-02-02 12:19:50 - root - INFO - ============================================================
+2026-02-02 12:19:53 - scraper - INFO - Chrome driver initialized
+2026-02-02 12:19:53 - scraper - INFO - Download directory: D:\Projects\SIMBA-RUNBOOKS\WKORPUSE_Runbook\downloads\20260202_121942
+2026-02-02 12:19:53 - scraper - INFO - Navigating to https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/ovsSec/BIP_CNTS10013V.xml&menuNo=921
+2026-02-02 12:20:18 - scraper - INFO - Page loaded successfully
+2026-02-02 12:20:18 - scraper - INFO - Setting filter: 결제금액 (Settlement Amount)
+2026-02-02 12:20:48 - scraper - ERROR - Timeout waiting for clickable element: input[id="sRdoGb1_input_0"]
+2026-02-02 12:20:48 - scraper - WARNING - Could not set settlement amount filter
+2026-02-02 12:20:48 - scraper - INFO - Setting filter: 순매수결제 (Net Purchase Settlement)
+2026-02-02 12:21:18 - scraper - ERROR - Timeout waiting for clickable element: input[id="sRdoGb2_input_3"]
+2026-02-02 12:21:18 - scraper - WARNING - Could not set net purchase filter
+2026-02-02 12:21:18 - scraper - INFO - Setting date range: 2026/01/30
+2026-02-02 12:21:49 - scraper - ERROR - Timeout waiting for element: input[id="sdtStrtDt_input"]
+2026-02-02 12:22:19 - scraper - ERROR - Timeout waiting for element: input[id="sdtEndDt_input"]
+2026-02-02 12:22:19 - scraper - INFO - Date range set to: 2026/01/30
+2026-02-02 12:22:19 - scraper - INFO - Setting filter: 미국 (USA)
+2026-02-02 12:22:49 - scraper - ERROR - Timeout waiting for clickable element: input[id="sRdoNtn_input_1"]
+2026-02-02 12:22:49 - scraper - WARNING - Could not set USA filter
+2026-02-02 12:22:49 - scraper - INFO - Clicking search button (조회)
+2026-02-02 12:23:19 - scraper - ERROR - Timeout waiting for clickable element: a[id="btnSrch"]
+2026-02-02 12:23:19 - scraper - ERROR - Failed to execute search
+2026-02-02 12:23:24 - scraper - INFO - Browser closed
+2026-02-02 12:23:24 - __main__ - ERROR - Download failed

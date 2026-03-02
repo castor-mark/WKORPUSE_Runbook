@@ -1,0 +1,31 @@
+2026-02-02 12:31:18 - root - INFO - ============================================================
+2026-02-02 12:31:18 - root - INFO - WKORPUSE Runbook - Logging initialized
+2026-02-02 12:31:18 - root - INFO - Log file: ./logs\20260202_123116\wkorpuse_20260202_123116.log
+2026-02-02 12:31:18 - root - INFO - Log level: DEBUG
+2026-02-02 12:31:18 - root - INFO - Run timestamp: 20260202_123116
+2026-02-02 12:31:18 - root - INFO - Data date: 20260130
+2026-02-02 12:31:18 - root - INFO - ============================================================
+2026-02-02 12:31:20 - scraper - INFO - Chrome driver initialized
+2026-02-02 12:31:20 - scraper - INFO - Download directory: D:\Projects\SIMBA-RUNBOOKS\WKORPUSE_Runbook\downloads\20260202_123116
+2026-02-02 12:31:20 - scraper - INFO - Navigating to https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/ovsSec/BIP_CNTS10013V.xml&menuNo=921
+2026-02-02 12:31:40 - scraper - INFO - Page loaded successfully
+2026-02-02 12:31:40 - scraper - INFO - Setting filter: 결제금액 (Settlement Amount)
+2026-02-02 12:31:43 - scraper - DEBUG - JS clicked 결제금액 radio
+2026-02-02 12:31:45 - scraper - INFO - Setting filter: 순매수결제 (Net Purchase Settlement)
+2026-02-02 12:31:45 - scraper - DEBUG - Clicked 순매수결제 radio
+2026-02-02 12:31:46 - scraper - INFO - Setting date range: 2026/01/30
+2026-02-02 12:31:46 - scraper - DEBUG - Start date set to: 2026/01/30
+2026-02-02 12:31:47 - scraper - DEBUG - End date set to: 2026/01/30
+2026-02-02 12:31:47 - scraper - INFO - Date range set to: 2026/01/30
+2026-02-02 12:31:47 - scraper - INFO - Setting filter: 미국 (USA)
+2026-02-02 12:31:47 - scraper - DEBUG - Clicked 미국 radio
+2026-02-02 12:31:48 - scraper - INFO - Clicking search button (조회)
+2026-02-02 12:31:48 - scraper - DEBUG - Clicked 조회 button (image)
+2026-02-02 12:31:53 - scraper - INFO - Search executed, waiting for results...
+2026-02-02 12:31:56 - scraper - INFO - Clicking Excel download button (엑셀다운로드)
+2026-02-02 12:31:57 - scraper - DEBUG - Clicked 엑셀다운로드 button
+2026-02-02 12:31:57 - scraper - INFO - Waiting for download to complete (timeout: 15s)
+2026-02-02 12:32:12 - scraper - ERROR - Download timeout - no .xls file found
+2026-02-02 12:32:12 - scraper - ERROR - Download failed
+2026-02-02 12:32:15 - scraper - INFO - Browser closed
+2026-02-02 12:32:15 - __main__ - ERROR - Download failed

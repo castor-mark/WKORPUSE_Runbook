@@ -1,0 +1,62 @@
+2026-02-02 16:31:53 - root - INFO - ============================================================
+2026-02-02 16:31:53 - root - INFO - WKORPUSE Runbook - Logging initialized
+2026-02-02 16:31:53 - root - INFO - Log file: ./logs\20260202_163152\wkorpuse_20260202_163152.log
+2026-02-02 16:31:53 - root - INFO - Log level: DEBUG
+2026-02-02 16:31:53 - root - INFO - Run timestamp: 20260202_163152
+2026-02-02 16:31:53 - root - INFO - Data date: 20260130
+2026-02-02 16:31:53 - root - INFO - ============================================================
+2026-02-02 16:31:56 - scraper - INFO - Chrome driver initialized
+2026-02-02 16:31:56 - scraper - INFO - Download directory: C:\Users\Mark Castro\Documents\WKORPUSE_Runbook\downloads\20260202_163152
+2026-02-02 16:31:56 - scraper - INFO - Navigating to https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/ovsSec/BIP_CNTS10013V.xml&menuNo=921
+2026-02-02 16:32:16 - scraper - INFO - Page loaded successfully
+2026-02-02 16:32:16 - scraper - INFO - Setting filter: 결제금액 (Settlement Amount)
+2026-02-02 16:32:20 - scraper - DEBUG - JS clicked 결제금액 radio
+2026-02-02 16:32:22 - scraper - INFO - Setting filter: 순매수결제 (Net Purchase Settlement)
+2026-02-02 16:32:23 - scraper - DEBUG - Clicked 순매수결제 radio
+2026-02-02 16:32:24 - scraper - INFO - Setting time period: 1주
+2026-02-02 16:32:26 - scraper - DEBUG - Time period set to: 1주
+2026-02-02 16:32:26 - scraper - INFO - Setting date range: 2026/01/30
+2026-02-02 16:32:27 - scraper - DEBUG - Clicked start date input
+2026-02-02 16:32:31 - scraper - DEBUG - Start date set to: 2026/01/30
+2026-02-02 16:32:31 - scraper - DEBUG - Clicked end date input
+2026-02-02 16:32:35 - scraper - DEBUG - End date set to: 2026/01/30
+2026-02-02 16:32:35 - scraper - INFO - Date range set to: 2026/01/30
+2026-02-02 16:32:35 - scraper - INFO - Setting filter: 미국 (USA)
+2026-02-02 16:32:36 - scraper - DEBUG - Clicked 미국 radio
+2026-02-02 16:32:37 - scraper - INFO - Clicking search button (조회)
+2026-02-02 16:32:37 - scraper - DEBUG - Waiting before search (simulating human review)...
+2026-02-02 16:32:40 - scraper - DEBUG - Clicked 조회 button (image)
+2026-02-02 16:32:45 - scraper - INFO - Search executed, waiting for results...
+2026-02-02 16:32:45 - scraper - INFO - Waiting for data table to load...
+2026-02-02 16:32:45 - scraper - INFO - Data table loaded with 109 rows
+2026-02-02 16:32:48 - scraper - INFO - Clicking Excel download button (엑셀다운로드)
+2026-02-02 16:32:48 - scraper - DEBUG - Waiting before download (simulating human review)...
+2026-02-02 16:32:51 - scraper - DEBUG - Clicked 엑셀다운로드 button
+2026-02-02 16:32:51 - scraper - INFO - Waiting for download to complete (timeout: 30s)
+2026-02-02 16:32:53 - scraper - INFO - Download complete: 주요국 외화주식 예탁결제현황.xls
+2026-02-02 16:32:53 - scraper - INFO - Successfully downloaded: C:\Users\Mark Castro\Documents\WKORPUSE_Runbook\downloads\20260202_163152\주요국 외화주식 예탁결제현황.xls
+2026-02-02 16:32:56 - scraper - INFO - Browser closed
+2026-02-02 16:32:56 - __main__ - INFO - Downloaded: C:\Users\Mark Castro\Documents\WKORPUSE_Runbook\downloads\20260202_163152\주요국 외화주식 예탁결제현황.xls
+2026-02-02 16:32:56 - parser - INFO - 
+Parsing file: C:\Users\Mark Castro\Documents\WKORPUSE_Runbook\downloads\20260202_163152\주요국 외화주식 예탁결제현황.xls
+2026-02-02 16:32:56 - parser - INFO - Reading file: C:\Users\Mark Castro\Documents\WKORPUSE_Runbook\downloads\20260202_163152\주요국 외화주식 예탁결제현황.xls
+2026-02-02 16:32:56 - parser - INFO - File detected as HTML format
+2026-02-02 16:32:56 - parser - INFO - File is HTML format, using HTML parser
+2026-02-02 16:32:56 - parser - INFO - Reading HTML table from file...
+2026-02-02 16:32:56 - parser - INFO - Trying EUC-KR encoding...
+2026-02-02 16:32:56 - parser - INFO - Successfully read HTML file
+2026-02-02 16:32:56 - parser - INFO - Shape: 50 rows x 7 columns
+2026-02-02 16:32:56 - parser - DEBUG - Columns: ['순위', '국가', '종목코드', '종목명', '매수결제', '매도결제', '순매수결제']
+2026-02-02 16:32:56 - parser - DEBUG - Expected columns: ['순위', '국가', '종목코드', '종목명', '매수결제', '매도결제', '순매수결제']
+2026-02-02 16:32:56 - parser - DEBUG - Actual columns: ['순위', '국가', '종목코드', '종목명', '매수결제', '매도결제', '순매수결제']
+2026-02-02 16:32:56 - parser - INFO - Cleaning DataFrame...
+2026-02-02 16:32:56 - parser - INFO - Cleaned DataFrame: 50 rows
+2026-02-02 16:32:56 - parser - INFO - Data validation completed
+2026-02-02 16:32:56 - parser - INFO - Successfully parsed file: 50 rows
+2026-02-02 16:32:56 - __main__ - INFO - Parsed 50 rows
+2026-02-02 16:32:56 - file_generator - INFO - Creating DATA file: ./output\20260202_163152\WKORPUSE_DATA_20260130.xls
+2026-02-02 16:32:56 - file_generator - INFO - DATA file saved: ./output\20260202_163152\WKORPUSE_DATA_20260130.xls
+2026-02-02 16:32:56 - file_generator - INFO - Creating CSV file: ./output\20260202_163152\WKORPUSE_DATA_20260130.csv
+2026-02-02 16:32:56 - file_generator - INFO - CSV file saved: ./output\20260202_163152\WKORPUSE_DATA_20260130.csv
+2026-02-02 16:32:56 - file_generator - INFO - Files also copied to 'latest' folder
+2026-02-02 16:32:56 - __main__ - INFO - Orchestrator completed successfully
